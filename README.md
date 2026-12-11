@@ -1,6 +1,6 @@
 # T3 Code iPad Focus 增强套件
 
-适用于 iPad Focus 浏览器访问 [https://app.t3.codes/](https://app.t3.codes/) 的油猴脚本（UserScript），包含 `@downloadURL` 与 `@updateURL`，支持通过链接直接安装与后续一键更新。
+适用于 iPad Focus 浏览器访问 [T3 Code 官网](https://app.t3.codes/) 和 [T3 Code 直连站](https://t3-direct.ricemiso.com/) 的油猴脚本（UserScript），包含 `@downloadURL` 与 `@updateURL`，支持通过链接直接安装与后续一键更新。
 
 ## 一键安装 / 更新链接
 
@@ -13,7 +13,9 @@
 
 > 在 iPad Focus 浏览器安装时，建议先删除此前手动粘贴安装的旧版本脚本，再通过上方 `.user.js` 链接安装，后续即可在脚本详情页检查并一键更新。
 
-## 主要功能（v2.2.7）
+## 主要功能（v2.2.8）
+
+- **支持 T3 Code 直连站（v2.2.8）**：更新后可在 `https://t3-direct.ricemiso.com/` 使用脚本，也可继续在 `https://app.t3.codes/` 使用。
 
 - **全局断连/重连毛玻璃遮罩与精准失败原因诊断（v2.2.7 新增，同步 Android `v1.4.10`）**：修复了部分打包环境下 `catalog` 与 `runAtomCommand` 的扫描发现及 `retryNow.run` 兜底调用；在离线、重连、退避、授权失效或同步未完成时自动弹出全屏毛玻璃诊断遮罩，逐条解释 `lastFailure`（含错误原因、底层诱因、经过链路、HTTP 状态码）、WebSocket 断开码（如 `1006` / `4401`）与退避倒计时，内置 `420ms` 防闪烁退避、`20s` 超时升级提醒，以及「立即重试」「刷新页面」一键入口（可在设置中按需关闭；忽略聊天正文代码块内文本，避免误判）。
 - **微信语音/IME 回车发送防回显（v2.2.7 新增，同步 Android `v1.4.11`）**：监听发送键（回车 / 发送按钮 / 表单提交）及编辑器清空动作，自动识别并拦截或擦除微信语音输入法在回车上屏发送后延迟回填的重复文本（支持 TipTap `clearContent` 与标点/重复拼接变体识别）；后续正常输入新内容、点击快捷短语或粘贴时自动解除保护，不误伤正常编辑。

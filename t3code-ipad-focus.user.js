@@ -2,13 +2,14 @@
 // @name T3 Code iPad Focus 增强套件
 // @name:zh-CN T3 Code iPad Focus 增强套件
 // @namespace https://app.t3.codes/
-// @version 2.2.7
+// @version 2.2.8
 // @author T3 Code iPad
 // @homepageURL https://github.com/xtongtong/t3code-ipad-userscript
 // @downloadURL https://raw.githubusercontent.com/xtongtong/t3code-ipad-userscript/main/t3code-ipad-focus.user.js
 // @updateURL https://raw.githubusercontent.com/xtongtong/t3code-ipad-userscript/main/t3code-ipad-focus.user.js
 // @description iPad Focus 浏览器增强：三态灵动悬浮胶囊（四边吸附自动横竖排）、跨设备 Agent/Magpie 额度面板、全局断连遮罩与诊断、微信语音/IME发送防回显、4 源大图预加载与灯箱缓存复用、唤醒极速重连与假死断开、多会话雷达、快捷短语栏、长代码折叠、键盘快捷键与LitongTheme浅色卡片
 // @match https://app.t3.codes/*
+// @match https://t3-direct.ricemiso.com/*
 // @run-at document-idle
 // @grant GM.setFullscreen
 // @grant GM.getFullscreenStatus
